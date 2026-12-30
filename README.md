@@ -53,8 +53,8 @@ Bias classifications are based on MediaBias/FactCheck, AllSides, the Reuters Ins
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/yourusername/india-media-bias-dashboard.git
-cd india-media-bias-dashboard
+git clone https://github.com/spray8x/media-bias-india.git
+cd media-bias-india
 ```
 
 **2. Run the setup script**
